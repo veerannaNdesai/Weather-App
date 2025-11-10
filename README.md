@@ -22,7 +22,6 @@ It allows users to search for any city and displays the **current temperature, w
 
 ---
 
-## 📷 Preview
-_Add a screenshot here (optional):_
-```html
-![Weather App Screenshot](screenshot.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c89269c7-0117-4099-9c3a-574bbc8d257e" />
+
+
